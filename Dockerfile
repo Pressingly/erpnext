@@ -139,7 +139,7 @@ USER frappe
 # the frappe source; ship a frappe change by bumping it in a commit here. It
 # must carry frappe.mpass_sso.
 ARG FRAPPE_REPO=https://github.com/Pressingly/frappe
-ARG FRAPPE_COMMIT=375bff60d05763cc435350f8f3b3755d68d8cf4a
+ARG FRAPPE_COMMIT=a8100e64a71b91cf5aab2ab92ea46a0c0e8cc9f3
 
 # bench init only clones branches and tags, so it gets the pinned commit from
 # a local checkout. The directory name becomes the app name.
